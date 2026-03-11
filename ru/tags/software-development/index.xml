@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Software Development | </title>
+    <link>https://LinaVinokur.github.io/ru/tags/software-development/</link>
+      <atom:link href="https://LinaVinokur.github.io/ru/tags/software-development/index.xml" rel="self" type="application/rss+xml" />
+    <description>Software Development</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Wed, 11 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://LinaVinokur.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
+      <title>Software Development</title>
+      <link>https://LinaVinokur.github.io/ru/tags/software-development/</link>
+    </image>
+    
+    <item>
+      <title>Непрерывное развертывание и CI/CD</title>
+      <link>https://LinaVinokur.github.io/ru/publications/01/</link>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://LinaVinokur.github.io/ru/publications/01/</guid>
+      <description>&lt;h2 id=&#34;-что-такое-cicd&#34;&gt;🚀 Что такое CI/CD&lt;/h2&gt;
+&lt;p&gt;В современной разработке программного обеспечения важную роль играет автоматизация процессов сборки, тестирования и развертывания. Для этого используется подход &lt;strong&gt;CI/CD (Continuous Integration / Continuous Delivery / Continuous Deployment)&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;CI/CD — это набор практик и инструментов, которые позволяют разработчикам быстрее и безопаснее доставлять новые версии программных продуктов.&lt;/p&gt;
+&lt;p&gt;Основная цель CI/CD — &lt;strong&gt;сократить время между написанием кода и его появлением в рабочей системе&lt;/strong&gt;, при этом сохраняя стабильность и качество программного обеспечения.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-непрерывная-интеграция-continuous-integration&#34;&gt;🔄 Непрерывная интеграция (Continuous Integration)&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Continuous Integration (CI)&lt;/strong&gt; — это процесс регулярного объединения изменений кода в общий репозиторий.&lt;/p&gt;
+&lt;p&gt;Каждый раз, когда разработчик добавляет изменения в проект:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;автоматически запускается сборка проекта&lt;/li&gt;
+&lt;li&gt;выполняются автоматические тесты&lt;/li&gt;
+&lt;li&gt;проверяется качество кода&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Это позволяет быстро обнаруживать ошибки и предотвращать проблемы, которые могут возникнуть при объединении большого количества изменений.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-непрерывная-доставка-continuous-delivery&#34;&gt;📦 Непрерывная доставка (Continuous Delivery)&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Continuous Delivery (CD)&lt;/strong&gt; — следующий этап после CI.&lt;/p&gt;
+&lt;p&gt;В этом процессе код автоматически готовится к развертыванию в рабочей среде. После успешного прохождения тестов новая версия приложения становится готовой к выпуску.&lt;/p&gt;
+&lt;p&gt;Основные преимущества:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;быстрый выпуск новых функций&lt;/li&gt;
+&lt;li&gt;снижение количества ошибок при релизе&lt;/li&gt;
+&lt;li&gt;стабильность системы&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Развертывание при этом обычно подтверждается вручную.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-непрерывное-развертывание-continuous-deployment&#34;&gt;⚙️ Непрерывное развертывание (Continuous Deployment)&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Continuous Deployment&lt;/strong&gt; — это более продвинутый уровень автоматизации.&lt;/p&gt;
+&lt;p&gt;В этом случае каждое изменение, которое успешно прошло тестирование, &lt;strong&gt;автоматически разворачивается в рабочей среде без ручного вмешательства&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Процесс выглядит следующим образом:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Разработчик отправляет изменения в репозиторий&lt;/li&gt;
+&lt;li&gt;Запускается автоматическая сборка&lt;/li&gt;
+&lt;li&gt;Выполняются тесты&lt;/li&gt;
+&lt;li&gt;Создается новая версия приложения&lt;/li&gt;
+&lt;li&gt;Система автоматически разворачивает обновление на сервере&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-инструменты-cicd&#34;&gt;🛠 Инструменты CI/CD&lt;/h2&gt;
+&lt;p&gt;Для реализации CI/CD используются специальные платформы и сервисы:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;GitHub Actions&lt;/li&gt;
+&lt;li&gt;GitLab CI/CD&lt;/li&gt;
+&lt;li&gt;Jenkins&lt;/li&gt;
+&lt;li&gt;CircleCI&lt;/li&gt;
+&lt;li&gt;Travis CI&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Эти инструменты позволяют автоматически выполнять сборку проекта, тестирование, анализ кода и развертывание приложения.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-почему-cicd-важен&#34;&gt;📈 Почему CI/CD важен&lt;/h2&gt;
+&lt;p&gt;Использование CI/CD дает разработчикам и компаниям несколько преимуществ:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;ускорение разработки&lt;/li&gt;
+&lt;li&gt;повышение качества программного обеспечения&lt;/li&gt;
+&lt;li&gt;снижение количества ошибок&lt;/li&gt;
+&lt;li&gt;быстрый выпуск обновлений&lt;/li&gt;
+&lt;li&gt;автоматизация процессов разработки&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Благодаря этому команды могут сосредоточиться на создании новых функций, а не на ручных операциях развертывания.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-итог&#34;&gt;💡 Итог&lt;/h2&gt;
+&lt;p&gt;Непрерывная интеграция и развертывание стали важной частью современной разработки программного обеспечения.&lt;/p&gt;
+&lt;p&gt;CI/CD помогает автоматизировать процессы, ускорить выпуск обновлений и сделать программные продукты более надежными. Поэтому сегодня эти практики активно используются в большинстве IT-команд и технологических компаний.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
