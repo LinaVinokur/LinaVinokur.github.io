@@ -5,12 +5,32 @@
     <link>https://LinaVinokur.github.io/ru/publications/</link>
       <atom:link href="https://LinaVinokur.github.io/ru/publications/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Wed, 11 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 21 Mar 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://LinaVinokur.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
       <title>Publications</title>
       <link>https://LinaVinokur.github.io/ru/publications/</link>
     </image>
+    
+    <item>
+      <title>Легковесные языки разметки</title>
+      <link>https://LinaVinokur.github.io/ru/publications/02/</link>
+      <pubDate>Sat, 21 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://LinaVinokur.github.io/ru/publications/02/</guid>
+      <description>&lt;h2 id=&#34;-что-такое-легковесные-языки-разметки&#34;&gt;📝 Что такое легковесные языки разметки&lt;/h2&gt;
+&lt;p&gt;На этой неделе я познакомилась с темой &lt;strong&gt;легковесных языков разметки&lt;/strong&gt; — инструментов, которые позволяют удобно структурировать текст без сложного синтаксиса. Они широко используются в разработке, документации и даже повседневной работе с текстами.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;💡 Легковесные языки разметки отличаются &lt;strong&gt;простотой и читаемостью&lt;/strong&gt; — текст остаётся понятным даже без обработки.&lt;/li&gt;
+&lt;li&gt;📄 Один из самых популярных примеров — &lt;strong&gt;Markdown&lt;/strong&gt;, который активно применяется в README-файлах, блогах и системах документации.&lt;/li&gt;
+&lt;li&gt;🧩 Также существуют другие форматы, такие как &lt;strong&gt;reStructuredText&lt;/strong&gt; и &lt;strong&gt;Asciidoc&lt;/strong&gt;, которые используются для более сложной документации.&lt;/li&gt;
+&lt;li&gt;⚙️ Такие языки позволяют быстро оформлять текст: добавлять заголовки, списки, ссылки и изображения без необходимости писать громоздкий код.&lt;/li&gt;
+&lt;li&gt;🌐 Они часто применяются в связке с системами контроля версий и платформами для совместной работы.&lt;/li&gt;
+&lt;li&gt;🚀 Благодаря своей простоте, легковесные языки разметки ускоряют процесс создания контента и делают его более удобным для редактирования.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Изучение этой темы помогло мне понять, насколько важно выбирать правильные инструменты для работы с информацией и документацией.&lt;/p&gt;
+&lt;p&gt;Впереди ещё больше интересных тем и новых знаний! 📚✨&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Непрерывное развертывание и CI/CD</title>
