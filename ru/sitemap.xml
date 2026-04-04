@@ -330,6 +330,10 @@
       href="https://LinaVinokur.github.io/ru/events/"
     /></url>
   <url>
+    <loc>https://LinaVinokur.github.io/ru/blog/03/</loc><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>https://LinaVinokur.github.io/ru/publications/03/</loc><changefreq>weekly</changefreq></url>
+  <url>
     <loc>https://LinaVinokur.github.io/ru/courses/hugo-blox/guide/formatting/button/</loc><changefreq>weekly</changefreq><xhtml:link
       rel="alternate"
       hreflang="en"
